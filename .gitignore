@@ -1,0 +1,5 @@
+build/
+DDSBuilder.exe
+DDSBuilder.exe.manifest
+PNGtoDDSConverter.exe
+PNGtoDDSConverter.exe.manifest
