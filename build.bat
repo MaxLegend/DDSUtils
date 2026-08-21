@@ -33,10 +33,20 @@ cl %FLAGS% /Fo"%OUT%\pngtodds\\" /Fd"%OUT%\pngtodds.pdb" /Fe"%ROOT%PNGtoDDSConve
    /link /SUBSYSTEM:WINDOWS
 if errorlevel 1 goto :failed
 
+echo Building OBJtoFBX Converter...
+cl %FLAGS% /Fo"%OUT%\objtofbx\\" /Fd"%OUT%\objtofbx.pdb" /Fe"%ROOT%OBJtoFBXConverter.exe" ^
+   "%ROOT%src\objtofbx\main.cpp" "%ROOT%src\objtofbx\objjob.cpp" ^
+   "%ROOT%src\objtofbx\objmodel.cpp" "%ROOT%src\objtofbx\fbxwriter.cpp" ^
+   "%ROOT%src\objtofbx\fbxexport.cpp" ^
+   "%ROOT%src\core\strutil.cpp" "%ROOT%src\ui\uikit.cpp" ^
+   /link /SUBSYSTEM:WINDOWS
+if errorlevel 1 goto :failed
+
 echo.
 echo Done:
 echo   %ROOT%DDSBuilder.exe
 echo   %ROOT%PNGtoDDSConverter.exe
+echo   %ROOT%OBJtoFBXConverter.exe
 exit /b 0
 
 :notoolchain

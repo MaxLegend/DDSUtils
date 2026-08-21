@@ -1,5 +1,7 @@
 build/
 DDSBuilder.exe
 DDSBuilder.exe.manifest
+OBJtoFBXConverter.exe
+OBJtoFBXConverter.exe.manifest
 PNGtoDDSConverter.exe
 PNGtoDDSConverter.exe.manifest
